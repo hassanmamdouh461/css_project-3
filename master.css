@@ -1,0 +1,97 @@
+/* reset عام */
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* الخلفية و التمركز */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    min-height: 100vh;      
+    background: linear-gradient(135deg, #ecf0f1, #d6eaf8); /* خلفية فاتحة متدرجة */
+    flex-direction: column;  
+}
+
+/* العنوان */
+h1 {
+    border: none;
+    margin-bottom: 20px;
+    width: 220px;
+    text-align: center;
+    padding: 12px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #3498db, #2980b9); /* جراديانت أزرق */
+    color: #fff; /* الخط أبيض */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+}
+h1:hover {
+    transform: scale(1.04); 
+}
+
+/* الفورم */
+form {
+    padding: 25px;
+    background-color: #fff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    border-radius: 12px;
+}
+
+/* الليبل */
+label {
+    display: block;
+    margin-bottom: 8px; 
+    font-weight: bold;
+    color: #34495e; /* رمادي مزرق */
+}
+
+/* المدخلات */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #bdc3c7;
+    border-radius: 8px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+input:hover,
+input:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 6px rgba(52, 152, 219, 0.4);
+}
+
+/* الزرار */
+button {
+    background: linear-gradient(135deg, #2980b9, #3498db);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 50%;
+    align-self: center;
+    padding: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: transform 0.2s ease-in-out, background 0.3s ease;
+}
+button:active {
+    transform: scale(1.05);
+}
+button:hover {
+    background: linear-gradient(135deg, #1f6391, #2471a3);
+}
+
+/* الفوتر */
+footer {
+    position: absolute;
+    bottom: 10px;
+    text-align: center;
+    width: 100%;
+    color: #7f8c8d;
+}
